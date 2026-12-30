@@ -1,0 +1,6 @@
+/* Only layout: colours and fonts come from the store's theme. */
+.parceleta-parcels { margin-bottom: 2em; }
+.parceleta-parcels ul { margin: 0; padding: 0; list-style: none; }
+.parceleta-parcels li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 0; padding: 1em 0; border-top: 1px solid; border-color: color-mix(in srgb, currentColor 15%, transparent); }
+.parceleta-parcels time::before { content: "·"; margin-inline: .4em; }
+.parceleta-parcels span { display: block; font-size: .9em; opacity: .8; overflow-wrap: anywhere; }
